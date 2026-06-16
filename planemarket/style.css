@@ -1,0 +1,152 @@
+/* Plane Market - Sprint 3 style */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+.main-header {
+    background: #111827;
+    color: white;
+    padding: 18px 0;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+
+.header-content {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-content h2 { margin: 0; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 14px;
+    font-weight: bold;
+}
+
+nav a:hover { text-decoration: underline; }
+
+.hero {
+    text-align: center;
+    padding: 40px 20px 10px;
+}
+
+h1 {
+    text-align: center;
+    margin: 30px 0 10px;
+    font-size: 38px;
+}
+
+h2 { color: #1f3b73; }
+
+.welcome, .role {
+    text-align: center;
+    font-size: 18px;
+}
+
+.products {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 20px 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card, .login-box, .form-box, .summary-box, .empty-cart, .success-page {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 6px 22px rgba(20, 40, 80, 0.10);
+}
+
+.card { text-align: center; }
+.card:hover { transform: translateY(-5px); transition: 0.2s; }
+
+.plane-icon { font-size: 55px; }
+.category { color: #667085; font-weight: bold; }
+.price { font-size: 22px; font-weight: bold; color: #0f766e; }
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-box { width: 380px; text-align: center; }
+.form-box, .summary-box, .empty-cart, .success-page {
+    max-width: 520px;
+    margin: 25px auto;
+}
+
+label { display: block; margin-top: 12px; font-weight: bold; }
+
+input[type="text"], input[type="password"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.card input[type="number"], .inline-form input[type="number"] {
+    width: 85px;
+}
+
+button, .back-btn, .small-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    background: #1f3b73;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button:hover, .back-btn:hover, .small-link:hover { background: #102a5c; }
+
+.danger { background: #dc2626; }
+.danger:hover { background: #991b1b; }
+
+.error-msg { color: #dc2626; font-weight: bold; }
+.success-msg { color: #15803d; font-weight: bold; text-align: center; }
+.hint { color: #667085; margin: 6px; }
+.register-link { color: #1f3b73; display: block; margin-top: 18px; }
+
+.cart-table {
+    width: min(1050px, 94%);
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(20, 40, 80, 0.10);
+}
+
+.cart-table th, .cart-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+.cart-table th { background: #1f3b73; color: white; }
+.inline-form { display: inline-block; }
+.total-box { text-align: center; margin: 20px; font-size: 24px; font-weight: bold; }
+.center { text-align: center; margin-bottom: 40px; }
+.success-page { text-align: center; }
